@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guess the number</title>
+  <style>
+    .box1{
+      font-family: ;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box1"></div>
+  <script>
+    let num;
+     const randomNumber=Math.floor(Math.random()*100)+1
+     attempt=0;
+
+     do{
+      num=parseInt(prompt("enter your value :"))
+      attempt++
+
+      if(num>randomNumber){
+        alert("Too high")
+      }
+      else if(num<randomNumber){
+        alert("Too low!")
+      }
+      else if (num==randomNumber){
+        alert("congratulation!")
+      }
+     }
+     while(num!=randomNumber);
+     document.write("Your Attempts : ", attempt)
+  // let value;
+  //  const randomNumber=Math.floor(Math.random()*100)+1
+  //  attempt=0;
+
+  // do{
+  //   value=parseInt(prompt("Enter no : "))
+  //   attempt++
+
+  //   if(value>randomNumber){
+  //     alert("Too High")
+  //   }
+  //   else if (value<randomNumber){
+  //     alert("Too Low!")
+  //   }
+  //   else if (value==randomNumber){
+  //     alert("You won!")
+  //   }
+  // }
+  // while(value!=randomNumber);
+  // document.write("Your attempts : ",attempt)
+
+
+</script>
+</body>
+
+</html>
