@@ -2,62 +2,38 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Guess the number</title>
-  <style>
-    .box1{
-      font-family: ;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <div class="box1"></div>
-  <script>
-    let num;
-     const randomNumber=Math.floor(Math.random()*100)+1
-     attempt=0;
 
-     do{
-      num=parseInt(prompt("enter your value :"))
-      attempt++
+    <div class="game-container">
 
-      if(num>randomNumber){
-        alert("Too high")
-      }
-      else if(num<randomNumber){
-        alert("Too low!")
-      }
-      else if (num==randomNumber){
-        alert("congratulation!")
-      }
-     }
-     while(num!=randomNumber);
-     document.write("Your Attempts : ", attempt)
-  // let value;
-  //  const randomNumber=Math.floor(Math.random()*100)+1
-  //  attempt=0;
+        <h1>Guess The Number</h1>
 
-  // do{
-  //   value=parseInt(prompt("Enter no : "))
-  //   attempt++
+        <p class="subtitle">A simple number guessing game</p>
 
-  //   if(value>randomNumber){
-  //     alert("Too High")
-  //   }
-  //   else if (value<randomNumber){
-  //     alert("Too Low!")
-  //   }
-  //   else if (value==randomNumber){
-  //     alert("You won!")
-  //   }
-  // }
-  // while(value!=randomNumber);
-  // document.write("Your attempts : ",attempt)
+        <div class="number-range">
+            Guess a number between <strong>1 - 100</strong>
+        </div>
 
+        <input type="number" id="guessInput" placeholder="Enter your guess">
 
-</script>
+        <button id="guessBtn" onclick="checkGuess()">Check Number</button>
+
+        <p id="message">Start guessing!</p>
+
+        <p class="attempts">Attempts: <span id="attemptCount">0</span></p>
+
+        <button class="reset-btn" onclick="resetGame()">New Game</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
 </body>
 
 </html>
