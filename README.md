@@ -49,6 +49,3 @@ Through this project, I practised:
 ## Deployment
 <a href="https://trrisha68.github.io/guess-random-number/">Click Here!</a>
 
----
-
-**Created with ❤️ using HTML, CSS & JavaScript.**
